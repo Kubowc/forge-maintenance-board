@@ -2,6 +2,10 @@
 
 Działający bez dodatkowych zależności prototyp dla niewielkiej firmy zajmującej się serwisem przemysłowym i utrzymaniem ruchu. Rozwija pierwotną tablicę zadań w bardziej realistyczny pierwszy produkt, a jednocześnie pozostaje łatwy do uruchomienia i zaprezentowania.
 
+## Wersja internetowa
+
+[Otwórz tablicę Forge](https://kubowc.github.io/forge-maintenance-board/)
+
 ## Uruchomienie
 
 Otwórz plik `index.html` w nowoczesnej przeglądarce. Instalacja ani budowanie projektu nie są wymagane.
